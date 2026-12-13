@@ -1,0 +1,160 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VENTRA | ABES Engineering College Events</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <h2 class="logo">VENTRA<span>.</span></h2>
+
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#events">Explore Events</a></li>
+                <li><a href="#registrations">My Registrations</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <a href="#events" class="nav-btn">Explore Now</a>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home" class="hero">
+            <p>WELCOME TO ABES CAMPUS LIFE</p>
+            <h1>Discover. Experience.<br>Belong.</h1>
+            <p class="hero-text">
+                Your campus, your community, your experiences.
+                Discover exciting events happening at ABES.
+            </p>
+            <a href="#events" class="hero-btn">
+                Explore Events →
+            </a>
+        </section>
+        <section id="events" class="events-section">
+            <div class="section-heading">
+                
+                <p class="eyebrow">FIND YOUR NEXT EXPERIENCE</p>
+                <h2>Explore Events</h2>
+                <p>Something exciting is always happening at ABES.</p>
+            </div>
+
+            <div class="event-controls">
+                <input type="text" id="searchInput" placeholder="Search events...">
+                <div class="filters">
+                <button class="filter-btn active" data-category="All">All</button>
+                <button class="filter-btn" data-category="Technical">Technical</button>
+                <button class="filter-btn" data-category="Cultural">Cultural</button>
+                <button class="filter-btn" data-category="Sports">Sports</button>
+                </div>
+            </div>
+     
+            <div class="event-grid" id="eventGrid"></div>
+
+        </section>
+       
+        <section id="registrations" class="registration-section">
+
+        <div class="section-heading">
+            <p class="eyebrow">BE PART OF THE EXPERIENCE</p>
+            <h2>Register for an Event</h2>
+            <p>Fill in your details and secure your spot.</p>
+        </div>
+
+        <form id="registrationForm" class="registration-form">
+
+            <div class="form-group">
+                <label for="studentName">Full Name</label>
+                <input type="text" id="studentName" placeholder="Enter your name" required>
+            </div>
+
+            <div class="form-group">
+                <label for="rollNumber">Roll Number</label>
+                <input type="text" id="rollNumber" placeholder="Enter your roll number" required>
+            </div>
+
+            <div class="form-group">
+                <label for="studentEmail">Email Address</label>
+                <input type="email" id="studentEmail" placeholder="Enter your email" required>
+            </div>
+
+            <div class="form-group">
+                <label for="eventSelect">Select Event</label>
+                <select id="eventSelect" required>
+                    <option value="">Choose an event</option>
+                </select>
+            </div>
+
+            <button type="submit" class="submit-btn">Complete Registration →</button>
+
+            <p id="formMessage"></p>
+
+        </form>
+
+        <div class="my-registrations">
+           <h2>My Registrations</h2>
+           <p>Your registered events will appear here.</p>
+           <div id="registrationList"></div>
+        </div>
+
+    </section>
+
+       
+    <section id="gallery" class="gallery-section">
+        <div class="section-heading">
+            <p class="eyebrow">CAMPUS MEMORIES</p>
+            <h2>Moments at ABES</h2>
+            <p>A glimpse of the energy, creativity and celebrations.</p>
+        </div>
+
+        <div class="gallery-grid">
+
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=700" alt="College conference">
+              <div class="gallery-overlay">Tech Events</div>
+            </div>
+
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1501386761578-eac5c94b800a?w=700" alt="Music festival">
+                <div class="gallery-overlay">Music & Festivals</div>
+            </div>
+
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1514525253161-7a46d19cd819?w=700" alt="Concert">
+                <div class="gallery-overlay">Cultural Nights</div>
+            </div>
+
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1461896836934-ffe607ba8211?w=700" alt="Sports event">
+                <div class="gallery-overlay">Sports Activities</div>
+            </div>
+
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1523580494863-6f3031224c94?w=700" alt="Students">
+                <div class="gallery-overlay">Student Life</div>
+            </div>
+
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=700" alt="Festival lights">
+                <div class="gallery-overlay">Celebrations</div>
+            </div>
+
+        </div>
+
+    </section>
+
+        <section id="contact">
+            <h2>Contact Us</h2>
+        </section>
+    </main>
+    <footer>
+        <p>© 2026 VENTRA | ABES Engineering College</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
