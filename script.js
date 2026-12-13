@@ -219,3 +219,19 @@ contactForm.addEventListener("submit", function (e) {
 
   contactForm.reset();
 });
+
+// ===== CONTACT FORM =====
+
+const contactForm = document.getElementById("contactForm");
+
+contactForm.addEventListener("submit", function (e) {
+    e.preventDefault();
+
+    const name = document.getElementById("contactName").value.trim();
+
+    const status = document.getElementById("contactStatus");
+
+    status.textContent = `Thank you, ${name}! Your message has been received.`;
+
+    contactForm.reset();
+});
